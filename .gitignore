@@ -1,0 +1,71 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled extensions
+*.so
+
+# -------------------------
+# Virtual Environment
+# -------------------------
+venv/
+env/
+.venv/
+
+# -------------------------
+# Jupyter Notebook
+# -------------------------
+.ipynb_checkpoints/
+
+# -------------------------
+# VS Code
+# -------------------------
+.vscode/
+
+# -------------------------
+# Environment Variables
+# -------------------------
+.env
+
+# -------------------------
+# Logs
+# -------------------------
+*.log
+
+# -------------------------
+# Build files
+# -------------------------
+build/
+dist/
+*.egg-info/
+
+# -------------------------
+# macOS / Windows
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Python cache
+# -------------------------
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# -------------------------
+# Model files (Optional)
+# Uncomment if you DON'T want to upload trained models
+# -------------------------
+# *.pkl
+# *.joblib
+# *.h5
+# *.keras
+
+# -------------------------
+# Large datasets (Optional)
+# Uncomment if datasets are very large
+# -------------------------
+# *.csv

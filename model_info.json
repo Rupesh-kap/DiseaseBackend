@@ -1,0 +1,118 @@
+{
+    "feature_names": [
+        "age",
+        "gender",
+        "ethnicity",
+        "occupation",
+        "diabetes",
+        "hypertension",
+        "asthma",
+        "heart_disease",
+        "cancer",
+        "fever",
+        "cough",
+        "fatigue",
+        "headache",
+        "chest_pain",
+        "shortness_of_breath",
+        "dizziness",
+        "nausea",
+        "blood_pressure_systolic",
+        "blood_pressure_diastolic",
+        "heart_rate",
+        "temperature",
+        "respiratory_rate",
+        "oxygen_saturation",
+        "blood_glucose",
+        "cholesterol",
+        "hemoglobin",
+        "white_blood_cells",
+        "physical_activity",
+        "smoking",
+        "alcohol",
+        "sleep_hours"
+    ],
+    "categorical_cols": [
+        "gender",
+        "ethnicity",
+        "occupation",
+        "physical_activity",
+        "smoking",
+        "alcohol"
+    ],
+    "numerical_cols": [
+        "age",
+        "blood_pressure_systolic",
+        "blood_pressure_diastolic",
+        "heart_rate",
+        "temperature",
+        "respiratory_rate",
+        "oxygen_saturation",
+        "blood_glucose",
+        "cholesterol",
+        "hemoglobin",
+        "white_blood_cells",
+        "sleep_hours"
+    ],
+    "target_classes": [
+        "Diabetes",
+        "Healthy",
+        "Heart Disease",
+        "Hypertension",
+        "Respiratory Infection"
+    ],
+    "accuracy": 0.9979838709677419,
+    "best_model": "XGBoost",
+    "model_comparison": [
+        {
+            "name": "Logistic Regression",
+            "cv_accuracy_mean": 0.9965,
+            "cv_accuracy_std": 0.002,
+            "test_accuracy": 0.996,
+            "precision_macro": 0.9972,
+            "recall_macro": 0.9962,
+            "f1_macro": 0.9967,
+            "roc_auc_macro": 1.0
+        },
+        {
+            "name": "Random Forest",
+            "cv_accuracy_mean": 0.9955,
+            "cv_accuracy_std": 0.0019,
+            "test_accuracy": 0.996,
+            "precision_macro": 0.9967,
+            "recall_macro": 0.9967,
+            "f1_macro": 0.9967,
+            "roc_auc_macro": 1.0
+        },
+        {
+            "name": "Gradient Boosting",
+            "cv_accuracy_mean": 0.9955,
+            "cv_accuracy_std": 0.0029,
+            "test_accuracy": 0.9919,
+            "precision_macro": 0.9944,
+            "recall_macro": 0.9924,
+            "f1_macro": 0.9933,
+            "roc_auc_macro": 1.0
+        },
+        {
+            "name": "XGBoost",
+            "cv_accuracy_mean": 0.995,
+            "cv_accuracy_std": 0.0023,
+            "test_accuracy": 0.998,
+            "precision_macro": 0.9986,
+            "recall_macro": 0.9981,
+            "f1_macro": 0.9983,
+            "roc_auc_macro": 1.0
+        },
+        {
+            "name": "SVM (RBF)",
+            "cv_accuracy_mean": 0.9944,
+            "cv_accuracy_std": 0.0029,
+            "test_accuracy": 0.998,
+            "precision_macro": 0.9986,
+            "recall_macro": 0.9981,
+            "f1_macro": 0.9983,
+            "roc_auc_macro": 1.0
+        }
+    ]
+}
